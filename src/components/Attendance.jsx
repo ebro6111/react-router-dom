@@ -7,4 +7,14 @@ function Attendance() {
     { name: "Dawit Bekele", status: "Present" },
     { name: "Martha Tadesse", status: "Present" }
   ]);
+
+ function changeStatus(name) {
+    setRecords(
+      records.map((record) =>
+        record.name === name
+          ? { ...record, status: record.status === "Present" ? "Absent" : "Present" }
+          : record
+      )
+    );
+  }
 }
