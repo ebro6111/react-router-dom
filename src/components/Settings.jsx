@@ -14,4 +14,4 @@ function Settings() {
   );
 }
 
-export default Settings;a
+export default Settings;

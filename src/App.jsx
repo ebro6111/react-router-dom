@@ -1,11 +1,10 @@
 import {BrowserRouter, Routes, Route} from "react-router-dom";
-import layout from "./components/Layout.jsx";
-import Dashboard from "components/Dashboard.jsx";
-import settings from "components/Settings.jsx";
-import departments from "components/Departments.jsx";
-import employees from "components/Employees.jsx";
-import attendance from "components/Attendance.jsx";
-
+import Layout from "./components/Layout";
+import Dashboard from "./components/Dashboard";
+import Employees from "./components/Employees";
+import Departments from "./components/Departments";
+import Attendance from "./components/Attendance";
+import Settings from "./components/Settings";
 function App() {
   return (
     <BrowserRouter>
