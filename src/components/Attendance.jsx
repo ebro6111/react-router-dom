@@ -17,4 +17,30 @@ function Attendance() {
       )
     );
   }
+   return (
+    <div>
+      <h1>Attendance</h1>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Employee</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          {records.map((record) => (
+            <tr key={record.name}>
+              <td>{record.name}</td>
+              <td>{record.status}</td>
+              <td>
+                <button onClick={() => changeStatus(record.name)}>Change</button>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
 }
